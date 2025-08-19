@@ -4,11 +4,11 @@ A Python script to check token balances for multiple wallet addresses on zkSync 
 
 ## Features
 
--  Check token balances for multiple wallet addresses
--  Support for both regular tokens and NFTs
--  Automatic duplicate address removal
--  Detailed results with statistics
--  Export results to text file
+-  Check token balances for multiple wallet addresses
+-  Support for both regular tokens and NFTs
+-  Automatic duplicate address removal
+-  Detailed results with statistics
+-  Export results to text file
 
 ## Requirements
 
@@ -19,7 +19,7 @@ A Python script to check token balances for multiple wallet addresses on zkSync 
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/your-username/zkLite-BalanceChecker.git
+git clone https://github.com/komik296/zkLite-BalanceChecker.git
 cd zkLite-BalanceChecker
 ```
 
@@ -49,7 +49,7 @@ python main.py
 
 The script accepts addresses in the following formats in `address.txt`:
 - Simple address: `0x1234...`
-- With arrow notation: `wallet_name ’ 0x1234...` (the script will extract the address part)
+- With arrow notation: `wallet_name ï¿½ 0x1234...` (the script will extract the address part)
 
 ## Output
 
