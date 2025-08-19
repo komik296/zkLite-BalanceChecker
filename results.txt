@@ -1,0 +1,25 @@
+Addresses found: 3, unique: 3
+
+--- Checking address: 0x585e79995217350756f6bd2661e7262e3d90028c ---
+Token: USDC, Amount: 0.15797
+Token: USDT, Amount: 0.158
+Token: NFT-92734, Amount: 1 (NFT)
+
+--- Checking address: 0xcb4c8cea953426abef62e95d0525a8c4ef2a3a3b ---
+Token: USDC, Amount: 0.15784
+Token: USDT, Amount: 0.15769
+Token: NFT-92079, Amount: 1 (NFT)
+
+--- Checking address: 0x9A73f1c2B482d67c3E9D1f5a0B44C85E6F8a12B4 ---
+Account Balances section not found - account might be empty.
+
+==================================================
+FINAL STATISTICS
+==================================================
+Total tokens found: 6
+
+Total tokens by type:
+NFT-92079: 1 total
+NFT-92734: 1 total
+USDC: 0.31581 total
+USDT: 0.31569 total
